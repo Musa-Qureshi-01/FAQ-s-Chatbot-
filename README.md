@@ -1,61 +1,69 @@
-#  FAQ Chatbot 🌱
+# Enterprise Knowledge Assistant
 
-A professional **Retrieval-Augmented Generation (RAG)** powered chatbot built with **LangChain**.  
-It retrieves relevant context from internal documents and generates precise, conversational answers using LLMs.  
-
----
-
-## ✨ Features
-- ⚡ **RAG Pipeline** – context-aware answers from your own data  
-- 🔍 **Vector Search** – semantic retrieval using FAISS/Chroma  
-- 🤖 **LLM Integration** – works with OpenAI, Google GenAI, or any LLM backend  
-- 🎨 **Interactive UI** – simple frontend powered by Streamlit  
-- 🛠️ **Customizable** – plug in your own knowledge base or FAQs  
+A production-ready **Retrieval-Augmented Generation (RAG)** assistant built for organizations to deliver accurate, context-aware responses from enterprise knowledge sources. Designed to improve internal knowledge discovery, reduce repetitive support requests, and provide employees with fast access to trusted information.
 
 ---
 
-## 🏗️ Tech Stack
-- [LangChain](https://www.langchain.com/) – Orchestration  
-- [OpenAI / Google GenAI](https://platform.openai.com/) – LLMs  
-- [FAISS / Chroma](https://www.trychroma.com/) – Vector Database  
-- [Streamlit](https://streamlit.io/) – Frontend  
+## Features
+
+* Enterprise RAG Pipeline — Generates responses grounded in organizational knowledge.
+* Semantic Knowledge Retrieval — Finds the most relevant information using vector search.
+* LLM-Powered Responses — Produces natural, context-aware answers with modern language models.
+* Knowledge Base Integration — Works with company documentation, policies, manuals, and internal resources.
+* Conversational Interface — Provides an intuitive chat experience for employees and teams.
+* Modular Architecture — Easily adaptable to different enterprise knowledge domains.
 
 ---
 
-## 🚀 Quick Start
-Clone the repository:
+## Tech Stack
+
+* LangChain — RAG orchestration
+* OpenAI / Google Gemini — Large Language Models
+* FAISS / Chroma — Vector Database
+* Python
+* Streamlit — Interactive Web Interface
+
+---
+
+## Getting Started
+
 ```bash
-git clone https://github.com/your-username/faq-chatbot.git
-cd faq-chatbot
+git clone https://github.com/your-username/enterprise-rag-assistant.git
+cd enterprise-rag-assistant
 pip install -r requirements.txt
-streamlit run main.py
+streamlit run app.py
 ```
----
-
-### 💡 Use Cases
-
-- Customer Support Automation
-- Internal Knowledge Base Assistant
-- FAQ Bots for Websites & Apps
-- Enterprise Knowledge Management
 
 ---
 
-### 📌 Roadmap
+## Enterprise Use Cases
 
- - Multi-document ingestion
- - Chat history memory
- - API deployment
- - Advanced UI with filters
+* Internal Knowledge Assistant
+* Employee Self-Service Support
+* Company Documentation Search
+* HR & Policy Assistance
+* Technical Documentation Assistant
+* Enterprise Knowledge Management
 
 ---
-### 🤝 Contributing
-- Contributions are welcome! Please open an issue or submit a pull request.
-  
----
-### 📜 License
 
-This project is licensed under the MIT License.
-See the LICENSE
- file for details.
- ---
+## Roadmap
+
+* Multi-source knowledge ingestion
+* Hybrid semantic and keyword retrieval
+* Conversation memory
+* Authentication and role-based access
+* REST API integration
+* Enterprise deployment
+
+---
+
+## Contributing
+
+Contributions are welcome. Feel free to open an issue or submit a pull request.
+
+---
+
+## License
+
+This project is licensed under the MIT License. See the `LICENSE` file for more information.
